@@ -34,7 +34,9 @@ var Brand = platform.Brand{
 	Nav: []platform.NavItem{
 		{Href: "/app/week", Label: "Calendar", Icon: "layers", Min: "viewer"}, {Href: "/app/people", Label: "Colleagues", Icon: "users", Min: "viewer"}, {Href: "/app/pages", Label: "Booking pages", Icon: "globe", Min: "viewer"}, {Href: "/app/polls", Label: "Polls", Icon: "list", Min: "viewer"}, {Href: "/app/changes", Label: "Changes", Icon: "clock", Min: "viewer"}, {Href: "/app/hours", Label: "Hours and habits", Icon: "bell", Min: "viewer"}, {Href: "/app/connect", Label: "Connections", Icon: "plug", Min: "viewer"}, {Href: "/app/kinds", Label: "Usual meetings", Icon: "book", Min: "viewer"}, {Href: "/app/holidays", Label: "Days off", Icon: "home", Min: "viewer"},
 	},
-	Metrics:   map[string]string{"lines": "lines", "model": "lines read by the language model"},
+	Metrics: map[string]string{"lines": "lines", "model": "lines read by the language model"},
+	Post: platform.Post{Title: "Two times are better than ten", Summary: "How to find an appointment without a week of messages.",
+		Body: "“When does it suit you?” sounds polite and hands the work to the other person. Ten suggestions are no better, because somebody now has to compare ten.\n\nOffer two times that differ, one in the morning and one in the afternoon, on different days. Say how long it will take and add the time zone if you do not live in the same place. If neither suits, the answer will usually bring a third.\n\nFor larger groups Halfpast has polls, and for strangers it has booking pages that show only times that are really free."},
 	About:     []string{"People do not think in forms. They say “half past twelve on Thursday”, and a calendar should be able to take that.", "We also think that software should not guess with your time. Halfpast shows what it understood, asks when there are two answers, says so when there is none, and can take every change back."},
 	DocsIntro: "Read and change your own calendar with a personal key, and manage shared lists with a workspace key.",
 }
