@@ -1,0 +1,519 @@
+abidjan|Africa/Abidjan
+abu dhabi|Asia/Dubai
+abuja|Africa/Lagos
+accra|Africa/Accra
+adak|America/Adak
+addis ababa|Africa/Addis_Ababa
+adelaide|Australia/Adelaide
+aden|Asia/Aden
+alexandria|Africa/Cairo
+algiers|Africa/Algiers
+almaty|Asia/Almaty
+amman|Asia/Amman
+amsterdam|Europe/Amsterdam
+anadyr|Asia/Anadyr
+anchorage|America/Anchorage
+andorra|Europe/Andorra
+anguilla|America/Anguilla
+ankara|Europe/Istanbul
+antananarivo|Indian/Antananarivo
+antigua|America/Antigua
+antwerp|Europe/Brussels
+apia|Pacific/Apia
+aqtau|Asia/Aqtau
+aqtobe|Asia/Aqtobe
+araguaina|America/Araguaina
+aruba|America/Aruba
+ashgabat|Asia/Ashgabat
+asmara|Africa/Asmara
+astrakhan|Europe/Astrakhan
+asuncion|America/Asuncion
+athens|Europe/Athens
+atikokan|America/Atikokan
+atlanta|America/New_York
+atyrau|Asia/Atyrau
+auckland|Pacific/Auckland
+austin|America/Chicago
+azores|Atlantic/Azores
+baghdad|Asia/Baghdad
+bahia|America/Bahia
+bahia banderas|America/Bahia_Banderas
+bahrain|Asia/Bahrain
+baku|Asia/Baku
+bali|Asia/Makassar
+bamako|Africa/Bamako
+bangalore|Asia/Kolkata
+bangkok|Asia/Bangkok
+bangui|Africa/Bangui
+banjul|Africa/Banjul
+barbados|America/Barbados
+barcelona|Europe/Madrid
+barnaul|Asia/Barnaul
+basel|Europe/Zurich
+beijing|Asia/Shanghai
+beirut|Asia/Beirut
+belem|America/Belem
+belgrade|Europe/Belgrade
+belize|America/Belize
+bengaluru|Asia/Kolkata
+bergen|Europe/Oslo
+berlin|Europe/Berlin
+bermuda|Atlantic/Bermuda
+bern|Europe/Zurich
+beulah|America/North_Dakota/Beulah
+birmingham|Europe/London
+bishkek|Asia/Bishkek
+bissau|Africa/Bissau
+blanc-sablon|America/Blanc-Sablon
+blantyre|Africa/Blantyre
+boa vista|America/Boa_Vista
+bogota|America/Bogota
+boise|America/Boise
+boston|America/New_York
+bougainville|Pacific/Bougainville
+brasilia|America/Sao_Paulo
+bratislava|Europe/Bratislava
+brazzaville|Africa/Brazzaville
+brisbane|Australia/Brisbane
+bristol|Europe/London
+broken hill|Australia/Broken_Hill
+brunei|Asia/Brunei
+brussels|Europe/Brussels
+bucharest|Europe/Bucharest
+budapest|Europe/Budapest
+buenos aires|America/Argentina/Buenos_Aires
+bujumbura|Africa/Bujumbura
+busan|Asia/Seoul
+busingen|Europe/Busingen
+cairo|Africa/Cairo
+calgary|America/Edmonton
+cambridge bay|America/Cambridge_Bay
+campo grande|America/Campo_Grande
+canary|Atlantic/Canary
+canberra|Australia/Sydney
+cancun|America/Cancun
+cape town|Africa/Johannesburg
+cape verde|Atlantic/Cape_Verde
+caracas|America/Caracas
+casablanca|Africa/Casablanca
+casey|Antarctica/Casey
+catamarca|America/Argentina/Catamarca
+cayenne|America/Cayenne
+cayman|America/Cayman
+center|America/North_Dakota/Center
+ceuta|Africa/Ceuta
+chagos|Indian/Chagos
+chatham|Pacific/Chatham
+chattogram|Asia/Dhaka
+chennai|Asia/Kolkata
+chicago|America/Chicago
+chihuahua|America/Chihuahua
+chisinau|Europe/Chisinau
+chita|Asia/Chita
+chittagong|Asia/Dhaka
+christmas|Indian/Christmas
+chuuk|Pacific/Chuuk
+ciudad juarez|America/Ciudad_Juarez
+cocos|Indian/Cocos
+cologne|Europe/Berlin
+colombo|Asia/Colombo
+comoro|Indian/Comoro
+conakry|Africa/Conakry
+copenhagen|Europe/Copenhagen
+cordoba|America/Argentina/Cordoba
+costa rica|America/Costa_Rica
+coyhaique|America/Coyhaique
+creston|America/Creston
+cuiaba|America/Cuiaba
+curacao|America/Curacao
+dakar|Africa/Dakar
+dallas|America/Chicago
+damascus|Asia/Damascus
+danmarkshavn|America/Danmarkshavn
+dar es salaam|Africa/Dar_es_Salaam
+darwin|Australia/Darwin
+davis|Antarctica/Davis
+dawson|America/Dawson
+dawson creek|America/Dawson_Creek
+delhi|Asia/Kolkata
+denver|America/Denver
+detroit|America/Detroit
+dhaka|Asia/Dhaka
+dili|Asia/Dili
+djibouti|Africa/Djibouti
+doha|Asia/Qatar
+dominica|America/Dominica
+douala|Africa/Douala
+dubai|Asia/Dubai
+dublin|Europe/Dublin
+dumontdurville|Antarctica/DumontDUrville
+durban|Africa/Johannesburg
+dushanbe|Asia/Dushanbe
+dusseldorf|Europe/Berlin
+easter|Pacific/Easter
+edinburgh|Europe/London
+edmonton|America/Edmonton
+efate|Pacific/Efate
+eirunepe|America/Eirunepe
+el aaiun|Africa/El_Aaiun
+el salvador|America/El_Salvador
+eucla|Australia/Eucla
+fakaofo|Pacific/Fakaofo
+famagusta|Asia/Famagusta
+faroe|Atlantic/Faroe
+fiji|Pacific/Fiji
+florence|Europe/Rome
+fort nelson|America/Fort_Nelson
+fortaleza|America/Fortaleza
+frankfurt|Europe/Berlin
+freetown|Africa/Freetown
+funafuti|Pacific/Funafuti
+gaborone|Africa/Gaborone
+galapagos|Pacific/Galapagos
+gambier|Pacific/Gambier
+gaza|Asia/Gaza
+gdansk|Europe/Warsaw
+geneva|Europe/Zurich
+gibraltar|Europe/Gibraltar
+glace bay|America/Glace_Bay
+glasgow|Europe/London
+gmt|UTC
+goose bay|America/Goose_Bay
+gothenburg|Europe/Stockholm
+grand turk|America/Grand_Turk
+graz|Europe/Vienna
+grenada|America/Grenada
+guadalcanal|Pacific/Guadalcanal
+guadeloupe|America/Guadeloupe
+guam|Pacific/Guam
+guangzhou|Asia/Shanghai
+guatemala|America/Guatemala
+guayaquil|America/Guayaquil
+guernsey|Europe/Guernsey
+guyana|America/Guyana
+halifax|America/Halifax
+hamburg|Europe/Berlin
+hanoi|Asia/Bangkok
+harare|Africa/Harare
+havana|America/Havana
+hawaii|Pacific/Honolulu
+hebron|Asia/Hebron
+helsinki|Europe/Helsinki
+hermosillo|America/Hermosillo
+ho chi minh|Asia/Ho_Chi_Minh
+hobart|Australia/Hobart
+hong kong|Asia/Hong_Kong
+honolulu|Pacific/Honolulu
+houston|America/Chicago
+hovd|Asia/Hovd
+hyderabad|Asia/Kolkata
+iceland|Atlantic/Reykjavik
+indianapolis|America/Indiana/Indianapolis
+inuvik|America/Inuvik
+iqaluit|America/Iqaluit
+irkutsk|Asia/Irkutsk
+islamabad|Asia/Karachi
+isle of man|Europe/Isle_of_Man
+istanbul|Europe/Istanbul
+jakarta|Asia/Jakarta
+jamaica|America/Jamaica
+jayapura|Asia/Jayapura
+jeddah|Asia/Riyadh
+jersey|Europe/Jersey
+jerusalem|Asia/Jerusalem
+johannesburg|Africa/Johannesburg
+juba|Africa/Juba
+jujuy|America/Argentina/Jujuy
+juneau|America/Juneau
+kabul|Asia/Kabul
+kaliningrad|Europe/Kaliningrad
+kamchatka|Asia/Kamchatka
+kampala|Africa/Kampala
+kanton|Pacific/Kanton
+karachi|Asia/Karachi
+kathmandu|Asia/Kathmandu
+kerguelen|Indian/Kerguelen
+khandyga|Asia/Khandyga
+khartoum|Africa/Khartoum
+kigali|Africa/Kigali
+kinshasa|Africa/Kinshasa
+kiritimati|Pacific/Kiritimati
+kirov|Europe/Kirov
+knox|America/Indiana/Knox
+kolkata|Asia/Kolkata
+kosrae|Pacific/Kosrae
+krakow|Europe/Warsaw
+kralendijk|America/Kralendijk
+krasnoyarsk|Asia/Krasnoyarsk
+kuala lumpur|Asia/Kuala_Lumpur
+kuching|Asia/Kuching
+kuwait|Asia/Kuwait
+kwajalein|Pacific/Kwajalein
+kyiv|Europe/Kyiv
+kyoto|Asia/Tokyo
+la paz|America/La_Paz
+la rioja|America/Argentina/La_Rioja
+lagos|Africa/Lagos
+lahore|Asia/Karachi
+las vegas|America/Los_Angeles
+leipzig|Europe/Berlin
+libreville|Africa/Libreville
+lima|America/Lima
+lindeman|Australia/Lindeman
+lisbon|Europe/Lisbon
+ljubljana|Europe/Ljubljana
+lome|Africa/Lome
+london|Europe/London
+longyearbyen|Arctic/Longyearbyen
+lord howe|Australia/Lord_Howe
+los angeles|America/Los_Angeles
+louisville|America/Kentucky/Louisville
+lower princes|America/Lower_Princes
+luanda|Africa/Luanda
+lubumbashi|Africa/Lubumbashi
+lusaka|Africa/Lusaka
+luxembourg|Europe/Luxembourg
+lyon|Europe/Paris
+macau|Asia/Macau
+maceio|America/Maceio
+macquarie|Antarctica/Macquarie
+madeira|Atlantic/Madeira
+madrid|Europe/Madrid
+magadan|Asia/Magadan
+mahe|Indian/Mahe
+majuro|Pacific/Majuro
+makassar|Asia/Makassar
+malabo|Africa/Malabo
+maldives|Indian/Maldives
+malmo|Europe/Stockholm
+malta|Europe/Malta
+managua|America/Managua
+manaus|America/Manaus
+manchester|Europe/London
+manila|Asia/Manila
+maputo|Africa/Maputo
+marengo|America/Indiana/Marengo
+mariehamn|Europe/Mariehamn
+marigot|America/Marigot
+marquesas|Pacific/Marquesas
+marrakesh|Africa/Casablanca
+marseille|Europe/Paris
+martinique|America/Martinique
+maseru|Africa/Maseru
+matamoros|America/Matamoros
+mauritius|Indian/Mauritius
+mawson|Antarctica/Mawson
+mayotte|Indian/Mayotte
+mazatlan|America/Mazatlan
+mbabane|Africa/Mbabane
+mcmurdo|Antarctica/McMurdo
+mecca|Asia/Riyadh
+medellin|America/Bogota
+melbourne|Australia/Melbourne
+mendoza|America/Argentina/Mendoza
+menominee|America/Menominee
+merida|America/Merida
+metlakatla|America/Metlakatla
+mexico city|America/Mexico_City
+miami|America/New_York
+midway|Pacific/Midway
+milan|Europe/Rome
+minneapolis|America/Chicago
+minsk|Europe/Minsk
+miquelon|America/Miquelon
+mogadishu|Africa/Mogadishu
+monaco|Europe/Monaco
+moncton|America/Moncton
+monrovia|Africa/Monrovia
+monterrey|America/Monterrey
+montevideo|America/Montevideo
+monticello|America/Kentucky/Monticello
+montreal|America/Toronto
+montserrat|America/Montserrat
+moscow|Europe/Moscow
+mumbai|Asia/Kolkata
+munich|Europe/Berlin
+muscat|Asia/Muscat
+nairobi|Africa/Nairobi
+naples|Europe/Rome
+nassau|America/Nassau
+nauru|Pacific/Nauru
+ndjamena|Africa/Ndjamena
+new delhi|Asia/Kolkata
+new orleans|America/Chicago
+new salem|America/North_Dakota/New_Salem
+new york|America/New_York
+niamey|Africa/Niamey
+nice|Europe/Paris
+nicosia|Asia/Nicosia
+niue|Pacific/Niue
+nome|America/Nome
+norfolk|Pacific/Norfolk
+noronha|America/Noronha
+nouakchott|Africa/Nouakchott
+noumea|Pacific/Noumea
+novokuznetsk|Asia/Novokuznetsk
+novosibirsk|Asia/Novosibirsk
+nuuk|America/Nuuk
+ojinaga|America/Ojinaga
+omsk|Asia/Omsk
+oral|Asia/Oral
+osaka|Asia/Tokyo
+oslo|Europe/Oslo
+ottawa|America/Toronto
+ouagadougou|Africa/Ouagadougou
+pago pago|Pacific/Pago_Pago
+palau|Pacific/Palau
+palmer|Antarctica/Palmer
+panama|America/Panama
+paramaribo|America/Paramaribo
+paris|Europe/Paris
+perth|Australia/Perth
+petersburg|America/Indiana/Petersburg
+philadelphia|America/New_York
+phnom penh|Asia/Phnom_Penh
+phoenix|America/Phoenix
+pitcairn|Pacific/Pitcairn
+podgorica|Europe/Podgorica
+pohnpei|Pacific/Pohnpei
+pontianak|Asia/Pontianak
+port moresby|Pacific/Port_Moresby
+port of spain|America/Port_of_Spain
+port-au-prince|America/Port-au-Prince
+portland|America/Los_Angeles
+porto|Europe/Lisbon
+porto velho|America/Porto_Velho
+porto-novo|Africa/Porto-Novo
+prague|Europe/Prague
+pretoria|Africa/Johannesburg
+puerto rico|America/Puerto_Rico
+punta arenas|America/Punta_Arenas
+pyongyang|Asia/Pyongyang
+qatar|Asia/Qatar
+qostanay|Asia/Qostanay
+quebec|America/Toronto
+quito|America/Guayaquil
+qyzylorda|Asia/Qyzylorda
+rankin inlet|America/Rankin_Inlet
+rarotonga|Pacific/Rarotonga
+recife|America/Recife
+regina|America/Regina
+resolute|America/Resolute
+reunion|Indian/Reunion
+reykjavik|Atlantic/Reykjavik
+riga|Europe/Riga
+rio|America/Sao_Paulo
+rio branco|America/Rio_Branco
+rio de janeiro|America/Sao_Paulo
+rio gallegos|America/Argentina/Rio_Gallegos
+riyadh|Asia/Riyadh
+rome|Europe/Rome
+rothera|Antarctica/Rothera
+rotterdam|Europe/Amsterdam
+saigon|Asia/Ho_Chi_Minh
+saipan|Pacific/Saipan
+sakhalin|Asia/Sakhalin
+salt lake city|America/Denver
+salta|America/Argentina/Salta
+salzburg|Europe/Vienna
+samara|Europe/Samara
+samarkand|Asia/Samarkand
+san diego|America/Los_Angeles
+san francisco|America/Los_Angeles
+san juan|America/Argentina/San_Juan
+san luis|America/Argentina/San_Luis
+san marino|Europe/San_Marino
+santarem|America/Santarem
+santiago|America/Santiago
+santo domingo|America/Santo_Domingo
+sao paulo|America/Sao_Paulo
+sao tome|Africa/Sao_Tome
+sarajevo|Europe/Sarajevo
+saratov|Europe/Saratov
+scoresbysund|America/Scoresbysund
+seattle|America/Los_Angeles
+seoul|Asia/Seoul
+seville|Europe/Madrid
+shanghai|Asia/Shanghai
+shenzhen|Asia/Shanghai
+simferopol|Europe/Simferopol
+singapore|Asia/Singapore
+sitka|America/Sitka
+skopje|Europe/Skopje
+sofia|Europe/Sofia
+south georgia|Atlantic/South_Georgia
+srednekolymsk|Asia/Srednekolymsk
+st barthelemy|America/St_Barthelemy
+st helena|Atlantic/St_Helena
+st johns|America/St_Johns
+st kitts|America/St_Kitts
+st lucia|America/St_Lucia
+st petersburg|Europe/Moscow
+st thomas|America/St_Thomas
+st vincent|America/St_Vincent
+stanley|Atlantic/Stanley
+stockholm|Europe/Stockholm
+stuttgart|Europe/Berlin
+swift current|America/Swift_Current
+sydney|Australia/Sydney
+sylhet|Asia/Dhaka
+syowa|Antarctica/Syowa
+tahiti|Pacific/Tahiti
+taipei|Asia/Taipei
+tallinn|Europe/Tallinn
+tarawa|Pacific/Tarawa
+tashkent|Asia/Tashkent
+tbilisi|Asia/Tbilisi
+tegucigalpa|America/Tegucigalpa
+tehran|Asia/Tehran
+tel aviv|Asia/Jerusalem
+tell city|America/Indiana/Tell_City
+the hague|Europe/Amsterdam
+thimphu|Asia/Thimphu
+thule|America/Thule
+tijuana|America/Tijuana
+tirane|Europe/Tirane
+tokyo|Asia/Tokyo
+tomsk|Asia/Tomsk
+tongatapu|Pacific/Tongatapu
+toronto|America/Toronto
+tortola|America/Tortola
+tripoli|Africa/Tripoli
+troll|Antarctica/Troll
+tucuman|America/Argentina/Tucuman
+tunis|Africa/Tunis
+ulaanbaatar|Asia/Ulaanbaatar
+ulyanovsk|Europe/Ulyanovsk
+urumqi|Asia/Urumqi
+ushuaia|America/Argentina/Ushuaia
+ust-nera|Asia/Ust-Nera
+utc|UTC
+vaduz|Europe/Vaduz
+valencia|Europe/Madrid
+vancouver|America/Vancouver
+vatican|Europe/Vatican
+venice|Europe/Rome
+vevay|America/Indiana/Vevay
+vienna|Europe/Vienna
+vientiane|Asia/Vientiane
+vilnius|Europe/Vilnius
+vincennes|America/Indiana/Vincennes
+vladivostok|Asia/Vladivostok
+volgograd|Europe/Volgograd
+vostok|Antarctica/Vostok
+wake|Pacific/Wake
+wallis|Pacific/Wallis
+warsaw|Europe/Warsaw
+washington|America/New_York
+wellington|Pacific/Auckland
+whitehorse|America/Whitehorse
+winamac|America/Indiana/Winamac
+windhoek|Africa/Windhoek
+winnipeg|America/Winnipeg
+yakutat|America/Yakutat
+yakutsk|Asia/Yakutsk
+yangon|Asia/Yangon
+yekaterinburg|Asia/Yekaterinburg
+yerevan|Asia/Yerevan
+zagreb|Europe/Zagreb
+zurich|Europe/Zurich
