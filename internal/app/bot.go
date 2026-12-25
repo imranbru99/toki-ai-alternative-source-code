@@ -491,7 +491,7 @@ func (s *service) remindOne(p *person) {
 		s.send(p, a)
 		return
 	}
-	s.a.Mail(p.Email, "Your "+d.Format("Monday, 2 January"), strings.Join(lines, "\n")+"\n")
+	s.a.MailPrivate(p.Email, "Your "+d.Format("Monday, 2 January"), strings.Join(lines, "\n")+"\n")
 }
 
 // outside calls go to the address in the server configuration, never to one from a user

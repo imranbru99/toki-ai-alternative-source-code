@@ -472,7 +472,7 @@ func (s *service) mailGuest(p *person, b Row, what string) {
 	if what != "cancelled" {
 		body += "\nSee, move or cancel it here:\n" + s.a.Cfg.BaseURL + "/booking/" + b.S("token") + "\n"
 	}
-	s.a.Mail(b.S("email"), subject, body)
+	s.a.MailPrivate(b.S("email"), subject, body)
 }
 
 // guest keeps a booking in step with its entry after the host changed the calendar.
